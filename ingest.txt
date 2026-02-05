@@ -1,4 +1,0 @@
-this is another data ingestion file
-
-I am ingesting batch data.
-
